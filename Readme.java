@@ -11,6 +11,7 @@ public class Readme {
     private String description;
     private List<String> requirements;
     private String command;
+    private String fileName;
 
     /**
      * Get the title of the readme.
@@ -102,6 +103,25 @@ public class Readme {
      */
     public String getCommand() {
         return command;
+    }
+
+    
+    /**
+     * Get the file name of the readme.
+     *
+     * @return the save file name
+     */
+    public String getFileName() {
+        return fileName;
+    }
+
+    /**
+     * Set the file name of the readme.
+     *
+     * @param fileName the new file name
+     */
+    public void setFileName(String fileName) {
+        this.fileName = fileName;
     }
 
     @Override
