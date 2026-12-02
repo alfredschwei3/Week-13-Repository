@@ -61,18 +61,13 @@ public class Problem1 {
             String command = scanner.nextLine().strip();
             readme.setCommand(command);
 
-<<<<<<< HEAD
-            // Read the title.
-            System.out.print("Type out the File Name: ");
-            readme.setTitle(scanner.nextLine());
-=======
             // Read the file name.
-            System.out.print("Type out the File Name");
+            System.out.print("Type out the File Name: ");
             readme.setFileName(scanner.nextLine());
->>>>>>> 3ccd57869eb16a7986e0fa42e081d08618028689
+            
         }
 
-        File readmeFile = new File("README.md");
+        File readmeFile = new File(readme.getFileName());
         try (PrintWriter printWriter = new PrintWriter(readmeFile)) {
             printWriter.print(readme);
         }
