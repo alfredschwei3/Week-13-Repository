@@ -105,6 +105,10 @@ public class Readme {
         return command;
     }
 
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 3ccd57869eb16a7986e0fa42e081d08618028689
     /**
      * Get the file name of the readme.
      *
@@ -115,7 +119,11 @@ public class Readme {
     }
 
     /**
+<<<<<<< HEAD
      * Set the save file name of the readme.
+=======
+     * Set the file name of the readme.
+>>>>>>> 3ccd57869eb16a7986e0fa42e081d08618028689
      *
      * @param fileName the new file name
      */
